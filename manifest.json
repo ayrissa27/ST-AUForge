@@ -1,0 +1,11 @@
+{
+    "display_name": "AUForge — Другая вселенная",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "Ayrissa",
+    "version": "0.1.0",
+    "homePage": "https://github.com/Ayrissa/ST-AUForge",
+    "auto_update": true
+}
